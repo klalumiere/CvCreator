@@ -50,7 +50,7 @@
         "label": "Skill Summary",
         "items": [
             {
-                "value": "Senior II Backend Developer at Coveo"
+                "value": "Senior II Backend Developer at Coveo, integrating agentic software development"
             },
             {
                 "value": "More than ten (10) years of experience in software development"
@@ -83,7 +83,7 @@
                 "tags": [ "computerScience" ]
             },
             {
-                "value": "Professional experienced with: AI-driven software development, Java, Google Test, AWS, RabbitMQ, clang-tidy, AI coding agents, Terraform, Kubernetes, Jenkins, Groovy, C#, Go, Eigen, PowerShell, Batch (Windows' cmd.exe), Qt, MPI, PETSc, SLEPc, OPEN CASCADE, C, Linux Kernel, MSBuild, Mercurial, VTK, LaTeX, Doxygen, Bitbucket, Jira, Confluence, Apache Ivy, macOS, Windows",
+                "value": "Professional experienced with: agentic (AI) software development, Java, Google Test, AWS, RabbitMQ, clang-tidy, Terraform, Kubernetes, Jenkins, Groovy, C#, Go, Eigen, PowerShell, Batch (Windows' cmd.exe), Qt, MPI, PETSc, SLEPc, OPEN CASCADE, C, Linux Kernel, MSBuild, Mercurial, VTK, LaTeX, Doxygen, Bitbucket, Jira, Confluence, Apache Ivy, macOS, Windows",
                 "tags": [ "computerScience" ]
             },
             {
@@ -150,16 +150,20 @@
                 "date": "July 2018 -",
                 "subitems": [
                     {
+                        "tags": [ "computerScience", "teaching" ],
+                        "value": "AI Champion: advance agentic software development across R&D by advising decision makers and comparing AI workflows"
+                    },
+                    {
+                        "tags": [ "computerScience", "teaching" ],
+                        "value": "Set up AI coding agents on the C++ repositories to raise test coverage and run codebase-wide refactorings"
+                    },
+                    {
                         "tags": [ "computerScience" ],
-                        "value": "Build a service and web UI to roll out new search engine versions without manual coordination with SRE"
+                        "value": "Build a service and web UI to roll out new search engine versions and visualize their costs, without manual coordination with SRE"
                     },
                     {
                         "tags": [ "computerScience", "teaching" ],
                         "value": "Lead the migration from self-hosted RabbitMQ to Amazon MQ, coordinating 7 teams across 13 repositories"
-                    },
-                    {
-                        "tags": [ "computerScience", "teaching" ],
-                        "value": "AI Champion: set up AI coding agents on the C++ repositories and use them to raise test coverage and run codebase-wide refactorings"
                     },
                     {
                         "tags": [ "computerScience", "teaching" ],
@@ -203,7 +207,7 @@
                     },
                     {
                         "tags": [ "teaching" ],
-                        "value": "Organize Lightning Talks and the R&D book club; conduct technical interviews"
+                        "value": "Organize and present Lightning Talks; organize the R&D book club; conduct technical interviews"
                     }
                 ]
             },

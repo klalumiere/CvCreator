@@ -49,7 +49,7 @@
         "label": "Sommaire de compétences",
         "items": [
             {
-                "value": "Développeur \"Backend Senior II\" chez Coveo"
+                "value": "Développeur \"Backend Senior II\" chez Coveo, intégrant le développement logiciel agentique"
             },
             {
                 "value": "Plus de dix (10) années d'expérience en développement logiciel"
@@ -82,7 +82,7 @@
                 "tags": [ "computerScience" ]
             },
             {
-                "value": "Expérimenté professionnellement avec: développement logiciel piloté par l'IA, Java, Google Test, AWS, RabbitMQ, clang-tidy, agents de programmation IA, Terraform, Kubernetes, Jenkins, Groovy, C#, Go, Eigen, PowerShell, Batch (Windows' cmd.exe), Qt, MPI, PETSc, SLEPc, OPEN CASCADE, C, Linux Kernel, MSBuild, Mercurial, VTK, LaTeX, Doxygen, Bitbucket, Jira, Confluence, Apache Ivy, macOS, Windows",
+                "value": "Expérimenté professionnellement avec: développement logiciel agentique (IA), Java, Google Test, AWS, RabbitMQ, clang-tidy, Terraform, Kubernetes, Jenkins, Groovy, C#, Go, Eigen, PowerShell, Batch (Windows' cmd.exe), Qt, MPI, PETSc, SLEPc, OPEN CASCADE, C, Linux Kernel, MSBuild, Mercurial, VTK, LaTeX, Doxygen, Bitbucket, Jira, Confluence, Apache Ivy, macOS, Windows",
                 "tags": [ "computerScience" ]
             },
             {
@@ -149,16 +149,20 @@
                 "date": "Juillet 2018 -",
                 "subitems": [
                     {
+                        "tags": [ "computerScience", "teaching" ],
+                        "value": "AI Champion: faire progresser le développement logiciel agentique en R&D en conseillant les décideurs et en comparant des flots de travail IA"
+                    },
+                    {
+                        "tags": [ "computerScience", "teaching" ],
+                        "value": "Mise en place d'agents de programmation IA sur les \"repositories\" C++ pour augmenter la couverture de tests et faire du refactoring à grande échelle"
+                    },
+                    {
                         "tags": [ "computerScience" ],
-                        "value": "Création d'un service et d'une interface web pour déployer les nouvelles versions du moteur de recherche sans coordination manuelle avec l'équipe SRE"
+                        "value": "Création d'un service et d'une interface web pour déployer les nouvelles versions du moteur de recherche et visualiser leurs coûts, sans coordination manuelle avec l'équipe SRE"
                     },
                     {
                         "tags": [ "computerScience", "teaching" ],
                         "value": "Direction de la migration de RabbitMQ auto-hébergé vers Amazon MQ, en coordonnant 7 équipes et 13 \"repositories\""
-                    },
-                    {
-                        "tags": [ "computerScience", "teaching" ],
-                        "value": "AI Champion: mise en place d'agents de programmation IA sur les \"repositories\" C++ et utilisation pour augmenter la couverture de tests et faire du refactoring à grande échelle"
                     },
                     {
                         "tags": [ "computerScience", "teaching" ],
@@ -202,7 +206,7 @@
                     },
                     {
                         "tags": [ "teaching" ],
-                        "value": "Organisation des Lightning Talks et du club de lecture R&D; entrevues techniques"
+                        "value": "Organisation et présentation de Lightning Talks; organisation du club de lecture R&D; entrevues techniques"
                     }
                 ]
             },
