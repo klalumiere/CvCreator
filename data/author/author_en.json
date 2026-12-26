@@ -50,13 +50,10 @@
         "label": "Skill Summary",
         "items": [
             {
-                "value": "Senior II Backend Developer at Coveo, integrating agentic software development"
+                "value": "Senior II Backend Developer at Coveo with a PhD in Physics, integrating agentic software development into large-scale C++ codebases"
             },
             {
                 "value": "More than ten (10) years of experience in software development"
-            },
-            {
-                "value": "PhD degree in Physics"
             },
             {
                 "value": "More than seven (7) years of research experience",
@@ -155,7 +152,7 @@
                     },
                     {
                         "tags": [ "computerScience", "teaching" ],
-                        "value": "Set up AI coding agents on the C++ repositories to raise test coverage and run codebase-wide refactorings"
+                        "value": "Set up AI coding agents on the C++ repositories to significantly raise test coverage and run codebase-wide refactorings"
                     },
                     {
                         "tags": [ "computerScience" ],
@@ -199,7 +196,7 @@
                     },
                     {
                         "tags": [ "teaching" ],
-                        "value": "Organize and present Lightning Talks; organize the R&D book club; conduct technical interviews"
+                        "value": "Organize and present Lightning Talks, including on agentic software development; organize the R&D book club; conduct technical interviews"
                     }
                 ]
             },

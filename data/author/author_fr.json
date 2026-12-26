@@ -49,13 +49,10 @@
         "label": "Sommaire de compétences",
         "items": [
             {
-                "value": "Développeur \"Backend Senior II\" chez Coveo, intégrant le développement logiciel agentique"
+                "value": "Développeur \"Backend Senior II\" chez Coveo, détenteur d'un doctorat en physique, intégrant le développement logiciel agentique à de grandes bases de code C++"
             },
             {
                 "value": "Plus de dix (10) années d'expérience en développement logiciel"
-            },
-            {
-                "value": "Doctorat en physique"
             },
             {
                 "value": "Plus de sept (7) années d'expérience en recherche",
@@ -154,7 +151,7 @@
                     },
                     {
                         "tags": [ "computerScience", "teaching" ],
-                        "value": "Mise en place d'agents de programmation IA sur les \"repositories\" C++ pour augmenter la couverture de tests et faire du refactoring à grande échelle"
+                        "value": "Mise en place d'agents de programmation IA sur les \"repositories\" C++ pour augmenter significativement la couverture de tests et faire du refactoring à grande échelle"
                     },
                     {
                         "tags": [ "computerScience" ],
@@ -198,7 +195,7 @@
                     },
                     {
                         "tags": [ "teaching" ],
-                        "value": "Organisation et présentation de Lightning Talks; organisation du club de lecture R&D; entrevues techniques"
+                        "value": "Organisation et présentation de Lightning Talks, notamment sur le développement logiciel agentique; organisation du club de lecture R&D; entrevues techniques"
                     }
                 ]
             },
