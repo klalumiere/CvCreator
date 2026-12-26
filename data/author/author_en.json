@@ -50,13 +50,10 @@
         "label": "Skill Summary",
         "items": [
             {
-                "value": "Senior II Backend Developer at Coveo"
+                "value": "Senior II Backend Developer at Coveo with a PhD in Physics, integrating agentic software development into large-scale C++ codebases"
             },
             {
                 "value": "More than ten (10) years of experience in software development"
-            },
-            {
-                "value": "PhD degree in Physics"
             },
             {
                 "value": "More than seven (7) years of research experience",
@@ -68,26 +65,26 @@
                         "value": "Conception and implementation of high performance programs"
                     },
                     {
-                        "value": "Team work leading to six (6) publications"
+                        "value": "Team work leading to seven (7) publications"
                     },
                     {
-                        "value": "Keynotes, with eight (8) in international conferences"
+                        "value": "Talks, including eight (8) at international conferences"
                     }
                 ]
             },
             {
-                "value": "Bilingual (english and french)"
+                "value": "Bilingual (English and French)"
             },
             {
                 "value": "Expert with: C++, Python, CMake, Linux, Docker, Bash, Microsoft vcpkg, GitHub",
                 "tags": [ "computerScience" ]
             },
             {
-                "value": "Professional experienced with: AI-driven software development, Java, Google Test, AWS, RabbitMQ, clang-tidy, AI coding agents, Terraform, Kubernetes, Jenkins, Groovy, C#, Go, Eigen, PowerShell, Batch (Windows' cmd.exe), Qt, MPI, PETSc, SLEPc, OPEN CASCADE, C, Linux Kernel, MSBuild, Mercurial, VTK, LaTeX, Doxygen, Bitbucket, Jira, Confluence, Apache Ivy, macOS, Windows",
+                "value": "Professional experience with: agentic (AI) software development, Java, Go, C#, C, AWS, Terraform, Kubernetes, RabbitMQ, Google Test, clang-tidy, Jenkins, Groovy, MPI, Qt",
                 "tags": [ "computerScience" ]
             },
             {
-                "value": "Personal experienced with: Rust, Clojure, React, Typescript, Kotlin, Ruby, Javascript, Jasmine, jQuery, HTML, CSS",
+                "value": "Personal experience with: Rust, Clojure, React, Typescript, Kotlin, Ruby, Javascript, Jasmine, jQuery, HTML, CSS",
                 "tags": [ "computerScience" ]
             },
             {
@@ -150,16 +147,20 @@
                 "date": "July 2018 -",
                 "subitems": [
                     {
+                        "tags": [ "computerScience", "teaching" ],
+                        "value": "AI Champion: advance agentic software development across R&D by advising decision makers and comparing AI workflows"
+                    },
+                    {
+                        "tags": [ "computerScience", "teaching" ],
+                        "value": "Set up AI coding agents on the C++ repositories to significantly raise test coverage and run codebase-wide refactorings"
+                    },
+                    {
                         "tags": [ "computerScience" ],
-                        "value": "Build a service and web UI to roll out new search engine versions without manual coordination with SRE"
+                        "value": "Build a service and web UI to roll out new search engine versions and visualize their costs, without manual coordination with SRE"
                     },
                     {
                         "tags": [ "computerScience", "teaching" ],
                         "value": "Lead the migration from self-hosted RabbitMQ to Amazon MQ, coordinating 7 teams across 13 repositories"
-                    },
-                    {
-                        "tags": [ "computerScience", "teaching" ],
-                        "value": "AI Champion: set up AI coding agents on the C++ repositories and use them to raise test coverage and run codebase-wide refactorings"
                     },
                     {
                         "tags": [ "computerScience", "teaching" ],
@@ -179,11 +180,7 @@
                     },
                     {
                         "tags": [ "computerScience" ],
-                        "value": "Retire Jenkins by moving the C++ teams' CI to GitHub Workflows, then to the company-standard pipeline"
-                    },
-                    {
-                        "tags": [ "computerScience" ],
-                        "value": "Retire a legacy central service (Node Manager) and stop building C++ on Windows"
+                        "value": "Retire Jenkins (for GitHub Workflows, then the company-standard pipeline), a legacy central service (Node Manager) and C++ builds on Windows"
                     },
                     {
                         "tags": [ "computerScience" ],
@@ -195,15 +192,11 @@
                     },
                     {
                         "tags": [ "computerScience", "teaching" ],
-                        "value": "Change the dependency manager of about one million lines of C++ code from a custom solution to Microsoft vcpkg, after an evaluation by an intern I supervised"
-                    },
-                    {
-                        "tags": [ "computerScience" ],
-                        "value": "Move the build system of about one million lines of C++ code from MSBuild to CMake"
+                        "value": "Modernize the build of about one million lines of C++ code: MSBuild to CMake, and a custom dependency manager to Microsoft vcpkg (evaluated by an intern I supervised)"
                     },
                     {
                         "tags": [ "teaching" ],
-                        "value": "Organize Lightning Talks and the R&D book club; conduct technical interviews"
+                        "value": "Organize and present Lightning Talks, including on agentic software development; organize the R&D book club; conduct technical interviews"
                     }
                 ]
             },
@@ -246,7 +239,7 @@
                 "subitems": [
                     {
                         "tags": [ "research" ],
-                        "value": "International collaboration with experimentalists, Paper writing, Keynote presentation, Analytic study of circuit quantum electrodynamics"
+                        "value": "International collaboration with experimentalists, Paper writing, Conference talks, Analytic study of circuit quantum electrodynamics"
                     },
                     {
                         "tags": [ "computerScience" ],
@@ -322,7 +315,7 @@
                 ]
             },
             {
-                "title": "Clerks",
+                "title": "Clerk",
                 "business": "Vidéoflash, Saint-Hyacinthe, Magog, Sherbrooke(Qc), Canada",
                 "date": "2003-2005",
                 "tags": [ "other" ]
@@ -354,14 +347,10 @@
         ]
     },
     "autodidactTraining": {
-        "label": "Autodidact training",
+        "label": "Self-directed learning",
         "relevantReadings": {
             "label": "Relevant readings",
             "subitems": [
-                {
-                    "authors": "Ben Horowitz",
-                    "title": "The Hard Thing About Hard Things: Building a Business When There Are No Easy Answers"
-                },
                 {
                     "authors": "Joshua Bloch",
                     "title": "Effective Java",
@@ -403,11 +392,6 @@
                     "title": "How to Measure Anything in Cybersecurity Risk"
                 },
                 {
-                    "authors": "Gene Kim, Kevin Behr, George Spafford",
-                    "title": "The Phoenix Project: A Novel About IT, DevOps, and Helping Your Business Win",
-                    "tags": [ "computerScience" ]
-                },
-                {
                     "authors": "Titus Winters, Tom Manshreck, Hyrum Wright",
                     "title": "Software Engineering at Google: Lessons Learned from Programming Over Time",
                     "tags": [ "computerScience" ]
@@ -428,18 +412,8 @@
                     "tags": [ "computerScience" ]
                 },
                 {
-                    "title": "The Clean Coder",
-                    "authors": "Robert C. Martin",
-                    "tags": [ "computerScience" ]
-                },
-                {
                     "title": "Thinking, Fast and Slow",
                     "authors": "Daniel Kahneman"
-                },
-                {
-                    "title": "Functional Programming in Java",
-                    "authors": "Venkat Subramaniam",
-                    "tags": [ "computerScience" ]
                 },
                 {
                     "title": "How Linux Works, 2nd Edition: What Every Superuser Should Know",
@@ -472,11 +446,6 @@
                     "tags": [ "computerScience" ]
                 },
                 {
-                    "title": "Agile Software Development, Principles, Patterns, and Practices",
-                    "authors": "Robert C. Martin",
-                    "tags": [ "computerScience" ]
-                },
-                {
                     "authors": "McClure, Scambray, Kurtz",
                     "title": "Hacking Exposed 7: Network Security Secrets and Solutions",
                     "tags": [ "computerScience" ]
@@ -484,11 +453,6 @@
                 {
                     "authors": "Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, Clifford Stein",
                     "title": "Introduction to Algorithms",
-                    "tags": [ "computerScience" ]
-                },
-                {
-                    "title": "Modern C++ Design",
-                    "authors": "Andrei Alexandrescu",
                     "tags": [ "computerScience" ]
                 },
                 {
@@ -502,48 +466,13 @@
                     "tags": [ "computerScience" ]
                 },
                 {
-                    "title": "Structure de données, notes IFT339, Université de Sherbrooke",
-                    "authors": "Jean Goulet",
-                    "tags": [ "computerScience" ]
-                },
-                {
-                    "title": "Programming Ruby",
-                    "authors": "Chad Fowler and Andy Hunt",
-                    "tags": [ "computerScience" ]
-                },
-                {
                     "title": "The C Programming Language",
                     "authors": "Brian Kernighan and Dennis Ritchie",
                     "tags": [ "computerScience" ]
                 },
                 {
-                    "title": "Modern C++ Programming with test driven development",
-                    "authors": "Jeff Langr",
-                    "tags": [ "computerScience" ]
-                },
-                {
                     "authors": "Brett Slatkin",
                     "title": "Effective Python",
-                    "tags": [ "computerScience" ]
-                },
-                {
-                    "authors": "Perkins, Redmond, Wilson",
-                    "title": "Seven Databases in Seven Weeks",
-                    "tags": [ "computerScience" ]
-                },
-                {
-                    "authors": "Radovan Bast",
-                    "title": "CMake Cookbook",
-                    "tags": [ "computerScience" ]
-                },
-                {
-                    "authors": "Herb Sutter, Andrei Alexandrescu",
-                    "title": "C++ Coding Standards: 101 Rules, Guidelines, and Best Practices",
-                    "tags": [ "computerScience" ]
-                },
-                {
-                    "authors": "Brian P. Hogan",
-                    "title": "Small, Sharp Software Tools: Harness the Combinatoric Power of Command-Line Tools and Utilities",
                     "tags": [ "computerScience" ]
                 }
             ]
@@ -607,7 +536,7 @@
         ]
     },
     "socialImplications": {
-        "label": "Social Implication",
+        "label": "Community Involvement",
         "items": [
             {
                 "value": "Stack Overflow https://stackoverflow.com/users/3068259/kevin"
@@ -616,13 +545,10 @@
                 "value": "Organize a C++ Meetup presenting our effort using large scale refactoring to replace a custom implementation of std::shared_ptr by the standard one"
             },
             {
-                "value": "Keynote \"Unit testing in scientific programming\" at Université de Sherbrooke (2013)"
+                "value": "Talk \"Unit testing in scientific programming\" at Université de Sherbrooke (2013)"
             },
             {
-                "value": "Keynote \"Clean Code in science\" at Université de Sherbrooke (2013)"
-            },
-            {
-                "value": "Organization of students versus professors hockey game (2012)"
+                "value": "Talk \"Clean Code in science\" at Université de Sherbrooke (2013)"
             },
             {
                 "value": "Physics representative at graduate students' association RECSUS (2012)"

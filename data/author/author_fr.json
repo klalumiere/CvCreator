@@ -49,13 +49,10 @@
         "label": "Sommaire de compétences",
         "items": [
             {
-                "value": "Développeur \"Backend Senior II\" chez Coveo"
+                "value": "Développeur \"Backend Senior II\" chez Coveo, détenteur d'un doctorat en physique, intégrant le développement logiciel agentique à de grandes bases de code C++"
             },
             {
                 "value": "Plus de dix (10) années d'expérience en développement logiciel"
-            },
-            {
-                "value": "Doctorat en physique"
             },
             {
                 "value": "Plus de sept (7) années d'expérience en recherche",
@@ -67,10 +64,10 @@
                         "value": "Conception et implantation de programmes hautes performances"
                     },
                     {
-                        "value": "Travaux d'équipe ayant mené à six (6) publications"
+                        "value": "Travaux d'équipe ayant mené à sept (7) publications"
                     },
                     {
-                        "value": "Présentation, dont huit (8) dans des conférences internationales"
+                        "value": "Présentations, dont huit (8) dans des conférences internationales"
                     }
                 ]
             },
@@ -82,7 +79,7 @@
                 "tags": [ "computerScience" ]
             },
             {
-                "value": "Expérimenté professionnellement avec: développement logiciel piloté par l'IA, Java, Google Test, AWS, RabbitMQ, clang-tidy, agents de programmation IA, Terraform, Kubernetes, Jenkins, Groovy, C#, Go, Eigen, PowerShell, Batch (Windows' cmd.exe), Qt, MPI, PETSc, SLEPc, OPEN CASCADE, C, Linux Kernel, MSBuild, Mercurial, VTK, LaTeX, Doxygen, Bitbucket, Jira, Confluence, Apache Ivy, macOS, Windows",
+                "value": "Expérimenté professionnellement avec: développement logiciel agentique (IA), Java, Go, C#, C, AWS, Terraform, Kubernetes, RabbitMQ, Google Test, clang-tidy, Jenkins, Groovy, MPI, Qt",
                 "tags": [ "computerScience" ]
             },
             {
@@ -90,7 +87,7 @@
                 "tags": [ "computerScience" ]
             },
             {
-                "value": "Familié avec: PHP",
+                "value": "Familier avec: PHP",
                 "tags": [ "computerScience" ]
             }            
         ]
@@ -149,16 +146,20 @@
                 "date": "Juillet 2018 -",
                 "subitems": [
                     {
+                        "tags": [ "computerScience", "teaching" ],
+                        "value": "AI Champion: faire progresser le développement logiciel agentique en R&D en conseillant les décideurs et en comparant des flots de travail IA"
+                    },
+                    {
+                        "tags": [ "computerScience", "teaching" ],
+                        "value": "Mise en place d'agents de programmation IA sur les \"repositories\" C++ pour augmenter significativement la couverture de tests et faire du refactoring à grande échelle"
+                    },
+                    {
                         "tags": [ "computerScience" ],
-                        "value": "Création d'un service et d'une interface web pour déployer les nouvelles versions du moteur de recherche sans coordination manuelle avec l'équipe SRE"
+                        "value": "Création d'un service et d'une interface web pour déployer les nouvelles versions du moteur de recherche et visualiser leurs coûts, sans coordination manuelle avec l'équipe SRE"
                     },
                     {
                         "tags": [ "computerScience", "teaching" ],
                         "value": "Direction de la migration de RabbitMQ auto-hébergé vers Amazon MQ, en coordonnant 7 équipes et 13 \"repositories\""
-                    },
-                    {
-                        "tags": [ "computerScience", "teaching" ],
-                        "value": "AI Champion: mise en place d'agents de programmation IA sur les \"repositories\" C++ et utilisation pour augmenter la couverture de tests et faire du refactoring à grande échelle"
                     },
                     {
                         "tags": [ "computerScience", "teaching" ],
@@ -178,11 +179,7 @@
                     },
                     {
                         "tags": [ "computerScience" ],
-                        "value": "Retrait de Jenkins en migrant l'IC des équipes C++ vers les workflows GitHub, puis vers le pipeline standard de l'entreprise"
-                    },
-                    {
-                        "tags": [ "computerScience" ],
-                        "value": "Retrait d'un service central historique (Node Manager) et arrêt des builds C++ sous Windows"
+                        "value": "Retrait de Jenkins (pour les workflows GitHub, puis le pipeline standard de l'entreprise), d'un service central historique (Node Manager) et des builds C++ sous Windows"
                     },
                     {
                         "tags": [ "computerScience" ],
@@ -194,15 +191,11 @@
                     },
                     {
                         "tags": [ "computerScience", "teaching" ],
-                        "value": "Changement du gestionnaire de dépendances d'environ un million de lignes de code C++ d'une solution personnalisée vers Microsoft vcpkg, après une évaluation par un stagiaire que j'ai supervisé"
-                    },
-                    {
-                        "tags": [ "computerScience" ],
-                        "value": "Déplacement du système de build d'environ un million de lignes de code C++ de MSBuild vers CMake"
+                        "value": "Modernisation du build d'environ un million de lignes de code C++: de MSBuild vers CMake, et d'un gestionnaire de dépendances personnalisé vers Microsoft vcpkg (évalué par un stagiaire que j'ai supervisé)"
                     },
                     {
                         "tags": [ "teaching" ],
-                        "value": "Organisation des Lightning Talks et du club de lecture R&D; entrevues techniques"
+                        "value": "Organisation et présentation de Lightning Talks, notamment sur le développement logiciel agentique; organisation du club de lecture R&D; entrevues techniques"
                     }
                 ]
             },
@@ -245,7 +238,7 @@
                 "subitems": [
                     {
                         "tags": [ "research" ],
-                        "value": "Collaboration internationale avec des expérimentateurs, Écritures d'articles, Présentation Keynote, Étude analytique de l'électrodynamique quantique en circuit"
+                        "value": "Collaboration internationale avec des expérimentateurs, Écriture d'articles, Présentations en conférence, Étude analytique de l'électrodynamique quantique en circuit"
                     },
                     {
                         "tags": [ "computerScience" ],
@@ -358,10 +351,6 @@
             "label": "Lectures pertinentes",
             "subitems": [
                 {
-                    "authors": "Ben Horowitz",
-                    "title": "The Hard Thing About Hard Things: Building a Business When There Are No Easy Answers"
-                },
-                {
                     "authors": "Joshua Bloch",
                     "title": "Effective Java",
                     "tags": [ "computerScience" ]
@@ -402,11 +391,6 @@
                     "title": "How to Measure Anything in Cybersecurity Risk"
                 },
                 {
-                    "authors": "Gene Kim, Kevin Behr, George Spafford",
-                    "title": "The Phoenix Project: A Novel About IT, DevOps, and Helping Your Business Win",
-                    "tags": [ "computerScience" ]
-                },
-                {
                     "authors": "Titus Winters, Tom Manshreck, Hyrum Wright",
                     "title": "Software Engineering at Google: Lessons Learned from Programming Over Time",
                     "tags": [ "computerScience" ]
@@ -427,18 +411,8 @@
                     "tags": [ "computerScience" ]
                 },
                 {
-                    "title": "The Clean Coder",
-                    "authors": "Robert C. Martin",
-                    "tags": [ "computerScience" ]
-                },
-                {
                     "title": "Thinking, Fast and Slow",
                     "authors": "Daniel Kahneman"
-                },
-                {
-                    "title": "Functional Programming in Java",
-                    "authors": "Venkat Subramaniam",
-                    "tags": [ "computerScience" ]
                 },
                 {
                     "title": "How Linux Works, 2nd Edition: What Every Superuser Should Know",
@@ -471,11 +445,6 @@
                     "tags": [ "computerScience" ]
                 },
                 {
-                    "title": "Agile Software Development, Principles, Patterns, and Practices",
-                    "authors": "Robert C. Martin",
-                    "tags": [ "computerScience" ]
-                },
-                {
                     "authors": "McClure, Scambray, Kurtz",
                     "title": "Hacking Exposed 7: Network Security Secrets and Solutions",
                     "tags": [ "computerScience" ]
@@ -483,11 +452,6 @@
                 {
                     "authors": "Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, Clifford Stein",
                     "title": "Introduction to Algorithms",
-                    "tags": [ "computerScience" ]
-                },
-                {
-                    "title": "Modern C++ Design",
-                    "authors": "Andrei Alexandrescu",
                     "tags": [ "computerScience" ]
                 },
                 {
@@ -501,48 +465,13 @@
                     "tags": [ "computerScience" ]
                 },
                 {
-                    "title": "Structure de données, notes IFT339, Université de Sherbrooke",
-                    "authors": "Jean Goulet",
-                    "tags": [ "computerScience" ]
-                },
-                {
-                    "title": "Programming Ruby",
-                    "authors": "Chad Fowler and Andy Hunt",
-                    "tags": [ "computerScience" ]
-                },
-                {
                     "title": "The C Programming Language",
                     "authors": "Brian Kernighan and Dennis Ritchie",
                     "tags": [ "computerScience" ]
                 },
                 {
-                    "title": "Modern C++ Programming with test driven development",
-                    "authors": "Jeff Langr",
-                    "tags": [ "computerScience" ]
-                },
-                {
                     "authors": "Brett Slatkin",
                     "title": "Effective Python",
-                    "tags": [ "computerScience" ]
-                },
-                {
-                    "authors": "Perkins, Redmond, Wilson",
-                    "title": "Seven Databases in Seven Weeks",
-                    "tags": [ "computerScience" ]
-                },
-                {
-                    "authors": "Radovan Bast",
-                    "title": "CMake Cookbook",
-                    "tags": [ "computerScience" ]
-                },
-                {
-                    "authors": "Herb Sutter, Andrei Alexandrescu",
-                    "title": "C++ Coding Standards: 101 Rules, Guidelines, and Best Practices",
-                    "tags": [ "computerScience" ]
-                },
-                {
-                    "authors": "Brian P. Hogan",
-                    "title": "Small, Sharp Software Tools: Harness the Combinatoric Power of Command-Line Tools and Utilities",
                     "tags": [ "computerScience" ]
                 }
             ]
@@ -605,22 +534,19 @@
         ]
     },
     "socialImplications": {
-        "label": "Implications sociales",
+        "label": "Engagement communautaire",
         "items": [
             {
                 "value": "Stack Overflow https://stackoverflow.com/users/3068259/kevin"
             },
             {
-                "value": "Organization d'un Meetup C++ présentant notre effort d'utilisation du refactoring à grande échelle pour remplacer une implémentation personnalisée de std::shared_ptr par celle standard"
+                "value": "Organisation d'un Meetup C++ présentant notre effort d'utilisation du refactoring à grande échelle pour remplacer une implémentation personnalisée de std::shared_ptr par celle standard"
             },
             {
                 "value": "Présentation \"Tests unitaires dans la programmation scientifique\" à l'Université de Sherbrooke (2013)"
             },
             {
                 "value": "Présentation \"Clean Code en science\" à l'Université de Sherbrooke (2013)"
-            },
-            {
-                "value": "Organisation de la partie de hockey étudiants contre professeurs (2012)"
             },
             {
                 "value": "Représentant de physique à l'association d'étudiants gradués RECSUS (2012)"
