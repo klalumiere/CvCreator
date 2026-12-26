@@ -189,6 +189,13 @@
     (test/is (string/blank?
               (renderer/render-html (section/map->AutodidactTrainingSection {:label "Autodidact training"})))))
 
+  (test/testing "render-html AutodidactTrainingSection is empty when every subitem is filtered out"
+    (test/is (string/blank?
+              (renderer/render-html (section/map->AutodidactTrainingSection
+                                     {:label "Autodidact training"
+                                      :relevantReadings (section/map->AutodidactTrainingItem
+                                                         {:label "Relevant readings" :subitems []})})))))
+
   (test/testing "render-html Item is empty if item is"
     (test/is (string/blank?
               (renderer/render-html (section/map->Item {:value ""})))))
@@ -196,6 +203,13 @@
   (test/testing "render-html Item is not empty"
     (test/is (not (string/blank?
                    (renderer/render-html an-item-with-subitems)))))
+
+  (test/testing "render-html Item nests its subitems inside its own list item"
+    (test/is (re-find #"(?s)^<li>An item with subitems<ul>.*</ul></li>\s*$"
+                      (renderer/render-html an-item-with-subitems))))
+
+  (test/testing "render-html Item has no nested list without subitems"
+    (test/is (not (string/includes? (renderer/render-html an-item) "<ul>"))))
 
   (test/testing "render-html PhoneItem is not empty when a phone number is provided"
     (test/is (not (string/blank?
@@ -218,6 +232,14 @@
   (test/testing "render-html HeadSection is not empty"
     (test/is (not (string/blank?
                    (renderer/render-html an-head-section)))))
+
+  (test/testing "render-html HeadSection contains the full address"
+    (test/is (string/includes? (renderer/render-html an-head-section)
+                               "<li>123 Street, Montréal (Qc), Canada, H2T 2F6</li>")))
+
+  (test/testing "render-html HeadSection skips missing contact information"
+    (test/is (not (string/includes? (renderer/render-html (section/map->HeadSection {:name "Alain Térieur"}))
+                                    "<li>"))))
 
   (test/testing "create-html is not empty"
     (test/is (not (string/blank?
