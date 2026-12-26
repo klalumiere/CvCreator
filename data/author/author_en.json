@@ -412,18 +412,8 @@
                     "tags": [ "computerScience" ]
                 },
                 {
-                    "title": "The Clean Coder",
-                    "authors": "Robert C. Martin",
-                    "tags": [ "computerScience" ]
-                },
-                {
                     "title": "Thinking, Fast and Slow",
                     "authors": "Daniel Kahneman"
-                },
-                {
-                    "title": "Functional Programming in Java",
-                    "authors": "Venkat Subramaniam",
-                    "tags": [ "computerScience" ]
                 },
                 {
                     "title": "How Linux Works, 2nd Edition: What Every Superuser Should Know",
@@ -463,11 +453,6 @@
                 {
                     "authors": "Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, Clifford Stein",
                     "title": "Introduction to Algorithms",
-                    "tags": [ "computerScience" ]
-                },
-                {
-                    "title": "Modern C++ Design",
-                    "authors": "Andrei Alexandrescu",
                     "tags": [ "computerScience" ]
                 },
                 {
