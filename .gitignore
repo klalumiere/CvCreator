@@ -1,5 +1,6 @@
 .calva/
 .clj-kondo/
+.DS_Store
 .lsp/
 *.class
 *.jar
