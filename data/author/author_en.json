@@ -83,7 +83,7 @@
                 "tags": [ "computerScience" ]
             },
             {
-                "value": "Professional experience with: agentic (AI) software development, Java, Google Test, AWS, RabbitMQ, clang-tidy, Terraform, Kubernetes, Jenkins, Groovy, C#, Go, Eigen, PowerShell, Batch (Windows' cmd.exe), Qt, MPI, PETSc, SLEPc, OPEN CASCADE, C, Linux Kernel, MSBuild, Mercurial, VTK, LaTeX, Doxygen, Bitbucket, Jira, Confluence, Apache Ivy, macOS, Windows",
+                "value": "Professional experience with: agentic (AI) software development, Java, Go, C#, C, AWS, Terraform, Kubernetes, RabbitMQ, Google Test, clang-tidy, Jenkins, Groovy, MPI, Qt",
                 "tags": [ "computerScience" ]
             },
             {
@@ -183,11 +183,7 @@
                     },
                     {
                         "tags": [ "computerScience" ],
-                        "value": "Retire Jenkins by moving the C++ teams' CI to GitHub Workflows, then to the company-standard pipeline"
-                    },
-                    {
-                        "tags": [ "computerScience" ],
-                        "value": "Retire a legacy central service (Node Manager) and stop building C++ on Windows"
+                        "value": "Retire Jenkins (for GitHub Workflows, then the company-standard pipeline), a legacy central service (Node Manager) and C++ builds on Windows"
                     },
                     {
                         "tags": [ "computerScience" ],
@@ -199,11 +195,7 @@
                     },
                     {
                         "tags": [ "computerScience", "teaching" ],
-                        "value": "Change the dependency manager of about one million lines of C++ code from a custom solution to Microsoft vcpkg, after an evaluation by an intern I supervised"
-                    },
-                    {
-                        "tags": [ "computerScience" ],
-                        "value": "Move the build system of about one million lines of C++ code from MSBuild to CMake"
+                        "value": "Modernize the build of about one million lines of C++ code: MSBuild to CMake, and a custom dependency manager to Microsoft vcpkg (evaluated by an intern I supervised)"
                     },
                     {
                         "tags": [ "teaching" ],
@@ -624,9 +616,6 @@
             },
             {
                 "value": "Talk \"Clean Code in science\" at Université de Sherbrooke (2013)"
-            },
-            {
-                "value": "Organization of students versus professors hockey game (2012)"
             },
             {
                 "value": "Physics representative at graduate students' association RECSUS (2012)"

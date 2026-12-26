@@ -82,7 +82,7 @@
                 "tags": [ "computerScience" ]
             },
             {
-                "value": "Expérimenté professionnellement avec: développement logiciel agentique (IA), Java, Google Test, AWS, RabbitMQ, clang-tidy, Terraform, Kubernetes, Jenkins, Groovy, C#, Go, Eigen, PowerShell, Batch (Windows' cmd.exe), Qt, MPI, PETSc, SLEPc, OPEN CASCADE, C, Linux Kernel, MSBuild, Mercurial, VTK, LaTeX, Doxygen, Bitbucket, Jira, Confluence, Apache Ivy, macOS, Windows",
+                "value": "Expérimenté professionnellement avec: développement logiciel agentique (IA), Java, Go, C#, C, AWS, Terraform, Kubernetes, RabbitMQ, Google Test, clang-tidy, Jenkins, Groovy, MPI, Qt",
                 "tags": [ "computerScience" ]
             },
             {
@@ -182,11 +182,7 @@
                     },
                     {
                         "tags": [ "computerScience" ],
-                        "value": "Retrait de Jenkins en migrant l'IC des équipes C++ vers les workflows GitHub, puis vers le pipeline standard de l'entreprise"
-                    },
-                    {
-                        "tags": [ "computerScience" ],
-                        "value": "Retrait d'un service central historique (Node Manager) et arrêt des builds C++ sous Windows"
+                        "value": "Retrait de Jenkins (pour les workflows GitHub, puis le pipeline standard de l'entreprise), d'un service central historique (Node Manager) et des builds C++ sous Windows"
                     },
                     {
                         "tags": [ "computerScience" ],
@@ -198,11 +194,7 @@
                     },
                     {
                         "tags": [ "computerScience", "teaching" ],
-                        "value": "Changement du gestionnaire de dépendances d'environ un million de lignes de code C++ d'une solution personnalisée vers Microsoft vcpkg, après une évaluation par un stagiaire que j'ai supervisé"
-                    },
-                    {
-                        "tags": [ "computerScience" ],
-                        "value": "Déplacement du système de build d'environ un million de lignes de code C++ de MSBuild vers CMake"
+                        "value": "Modernisation du build d'environ un million de lignes de code C++: de MSBuild vers CMake, et d'un gestionnaire de dépendances personnalisé vers Microsoft vcpkg (évalué par un stagiaire que j'ai supervisé)"
                     },
                     {
                         "tags": [ "teaching" ],
@@ -622,9 +614,6 @@
             },
             {
                 "value": "Présentation \"Clean Code en science\" à l'Université de Sherbrooke (2013)"
-            },
-            {
-                "value": "Organisation de la partie de hockey étudiants contre professeurs (2012)"
             },
             {
                 "value": "Représentant de physique à l'association d'étudiants gradués RECSUS (2012)"
