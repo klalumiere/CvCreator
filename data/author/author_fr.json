@@ -67,10 +67,10 @@
                         "value": "Conception et implantation de programmes hautes performances"
                     },
                     {
-                        "value": "Travaux d'équipe ayant mené à six (6) publications"
+                        "value": "Travaux d'équipe ayant mené à sept (7) publications"
                     },
                     {
-                        "value": "Présentation, dont huit (8) dans des conférences internationales"
+                        "value": "Présentations, dont huit (8) dans des conférences internationales"
                     }
                 ]
             },
@@ -90,7 +90,7 @@
                 "tags": [ "computerScience" ]
             },
             {
-                "value": "Familié avec: PHP",
+                "value": "Familier avec: PHP",
                 "tags": [ "computerScience" ]
             }            
         ]
@@ -249,7 +249,7 @@
                 "subitems": [
                     {
                         "tags": [ "research" ],
-                        "value": "Collaboration internationale avec des expérimentateurs, Écritures d'articles, Présentation Keynote, Étude analytique de l'électrodynamique quantique en circuit"
+                        "value": "Collaboration internationale avec des expérimentateurs, Écriture d'articles, Présentations en conférence, Étude analytique de l'électrodynamique quantique en circuit"
                     },
                     {
                         "tags": [ "computerScience" ],
@@ -609,13 +609,13 @@
         ]
     },
     "socialImplications": {
-        "label": "Implications sociales",
+        "label": "Engagement communautaire",
         "items": [
             {
                 "value": "Stack Overflow https://stackoverflow.com/users/3068259/kevin"
             },
             {
-                "value": "Organization d'un Meetup C++ présentant notre effort d'utilisation du refactoring à grande échelle pour remplacer une implémentation personnalisée de std::shared_ptr par celle standard"
+                "value": "Organisation d'un Meetup C++ présentant notre effort d'utilisation du refactoring à grande échelle pour remplacer une implémentation personnalisée de std::shared_ptr par celle standard"
             },
             {
                 "value": "Présentation \"Tests unitaires dans la programmation scientifique\" à l'Université de Sherbrooke (2013)"

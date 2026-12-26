@@ -68,26 +68,26 @@
                         "value": "Conception and implementation of high performance programs"
                     },
                     {
-                        "value": "Team work leading to six (6) publications"
+                        "value": "Team work leading to seven (7) publications"
                     },
                     {
-                        "value": "Keynotes, with eight (8) in international conferences"
+                        "value": "Talks, including eight (8) at international conferences"
                     }
                 ]
             },
             {
-                "value": "Bilingual (english and french)"
+                "value": "Bilingual (English and French)"
             },
             {
                 "value": "Expert with: C++, Python, CMake, Linux, Docker, Bash, Microsoft vcpkg, GitHub",
                 "tags": [ "computerScience" ]
             },
             {
-                "value": "Professional experienced with: agentic (AI) software development, Java, Google Test, AWS, RabbitMQ, clang-tidy, Terraform, Kubernetes, Jenkins, Groovy, C#, Go, Eigen, PowerShell, Batch (Windows' cmd.exe), Qt, MPI, PETSc, SLEPc, OPEN CASCADE, C, Linux Kernel, MSBuild, Mercurial, VTK, LaTeX, Doxygen, Bitbucket, Jira, Confluence, Apache Ivy, macOS, Windows",
+                "value": "Professional experience with: agentic (AI) software development, Java, Google Test, AWS, RabbitMQ, clang-tidy, Terraform, Kubernetes, Jenkins, Groovy, C#, Go, Eigen, PowerShell, Batch (Windows' cmd.exe), Qt, MPI, PETSc, SLEPc, OPEN CASCADE, C, Linux Kernel, MSBuild, Mercurial, VTK, LaTeX, Doxygen, Bitbucket, Jira, Confluence, Apache Ivy, macOS, Windows",
                 "tags": [ "computerScience" ]
             },
             {
-                "value": "Personal experienced with: Rust, Clojure, React, Typescript, Kotlin, Ruby, Javascript, Jasmine, jQuery, HTML, CSS",
+                "value": "Personal experience with: Rust, Clojure, React, Typescript, Kotlin, Ruby, Javascript, Jasmine, jQuery, HTML, CSS",
                 "tags": [ "computerScience" ]
             },
             {
@@ -250,7 +250,7 @@
                 "subitems": [
                     {
                         "tags": [ "research" ],
-                        "value": "International collaboration with experimentalists, Paper writing, Keynote presentation, Analytic study of circuit quantum electrodynamics"
+                        "value": "International collaboration with experimentalists, Paper writing, Conference talks, Analytic study of circuit quantum electrodynamics"
                     },
                     {
                         "tags": [ "computerScience" ],
@@ -326,7 +326,7 @@
                 ]
             },
             {
-                "title": "Clerks",
+                "title": "Clerk",
                 "business": "Vidéoflash, Saint-Hyacinthe, Magog, Sherbrooke(Qc), Canada",
                 "date": "2003-2005",
                 "tags": [ "other" ]
@@ -358,7 +358,7 @@
         ]
     },
     "autodidactTraining": {
-        "label": "Autodidact training",
+        "label": "Self-directed learning",
         "relevantReadings": {
             "label": "Relevant readings",
             "subitems": [
@@ -611,7 +611,7 @@
         ]
     },
     "socialImplications": {
-        "label": "Social Implication",
+        "label": "Community Involvement",
         "items": [
             {
                 "value": "Stack Overflow https://stackoverflow.com/users/3068259/kevin"
@@ -620,10 +620,10 @@
                 "value": "Organize a C++ Meetup presenting our effort using large scale refactoring to replace a custom implementation of std::shared_ptr by the standard one"
             },
             {
-                "value": "Keynote \"Unit testing in scientific programming\" at Université de Sherbrooke (2013)"
+                "value": "Talk \"Unit testing in scientific programming\" at Université de Sherbrooke (2013)"
             },
             {
-                "value": "Keynote \"Clean Code in science\" at Université de Sherbrooke (2013)"
+                "value": "Talk \"Clean Code in science\" at Université de Sherbrooke (2013)"
             },
             {
                 "value": "Organization of students versus professors hockey game (2012)"
