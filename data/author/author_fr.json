@@ -351,10 +351,6 @@
             "label": "Lectures pertinentes",
             "subitems": [
                 {
-                    "authors": "Ben Horowitz",
-                    "title": "The Hard Thing About Hard Things: Building a Business When There Are No Easy Answers"
-                },
-                {
                     "authors": "Joshua Bloch",
                     "title": "Effective Java",
                     "tags": [ "computerScience" ]
@@ -393,11 +389,6 @@
                 {
                     "authors": "Douglas W. Hubbard, Richard Seiersen",
                     "title": "How to Measure Anything in Cybersecurity Risk"
-                },
-                {
-                    "authors": "Gene Kim, Kevin Behr, George Spafford",
-                    "title": "The Phoenix Project: A Novel About IT, DevOps, and Helping Your Business Win",
-                    "tags": [ "computerScience" ]
                 },
                 {
                     "authors": "Titus Winters, Tom Manshreck, Hyrum Wright",
@@ -464,11 +455,6 @@
                     "tags": [ "computerScience" ]
                 },
                 {
-                    "title": "Agile Software Development, Principles, Patterns, and Practices",
-                    "authors": "Robert C. Martin",
-                    "tags": [ "computerScience" ]
-                },
-                {
                     "authors": "McClure, Scambray, Kurtz",
                     "title": "Hacking Exposed 7: Network Security Secrets and Solutions",
                     "tags": [ "computerScience" ]
@@ -494,23 +480,8 @@
                     "tags": [ "computerScience" ]
                 },
                 {
-                    "title": "Structure de données, notes IFT339, Université de Sherbrooke",
-                    "authors": "Jean Goulet",
-                    "tags": [ "computerScience" ]
-                },
-                {
-                    "title": "Programming Ruby",
-                    "authors": "Chad Fowler and Andy Hunt",
-                    "tags": [ "computerScience" ]
-                },
-                {
                     "title": "The C Programming Language",
                     "authors": "Brian Kernighan and Dennis Ritchie",
-                    "tags": [ "computerScience" ]
-                },
-                {
-                    "title": "Modern C++ Programming with test driven development",
-                    "authors": "Jeff Langr",
                     "tags": [ "computerScience" ]
                 },
                 {
@@ -521,21 +492,6 @@
                 {
                     "authors": "Perkins, Redmond, Wilson",
                     "title": "Seven Databases in Seven Weeks",
-                    "tags": [ "computerScience" ]
-                },
-                {
-                    "authors": "Radovan Bast",
-                    "title": "CMake Cookbook",
-                    "tags": [ "computerScience" ]
-                },
-                {
-                    "authors": "Herb Sutter, Andrei Alexandrescu",
-                    "title": "C++ Coding Standards: 101 Rules, Guidelines, and Best Practices",
-                    "tags": [ "computerScience" ]
-                },
-                {
-                    "authors": "Brian P. Hogan",
-                    "title": "Small, Sharp Software Tools: Harness the Combinatoric Power of Command-Line Tools and Utilities",
                     "tags": [ "computerScience" ]
                 }
             ]
