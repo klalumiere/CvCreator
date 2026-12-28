@@ -156,15 +156,15 @@
                     },
                     {
                         "tags": [ "computerScience" ],
-                        "value": "Build a service and web UI to roll out new search engine versions and visualize their costs, without manual coordination with SRE"
+                        "value": "Built a service and web UI to roll out new search engine versions and visualize their costs, without manual coordination with SRE"
                     },
                     {
                         "tags": [ "computerScience", "teaching" ],
-                        "value": "Lead the migration from self-hosted RabbitMQ to Amazon MQ, coordinating 7 teams across 13 repositories"
+                        "value": "Led the migration from self-hosted RabbitMQ to Amazon MQ, coordinating 7 teams across 13 repositories"
                     },
                     {
                         "tags": [ "computerScience", "teaching" ],
-                        "value": "Lead the effort to implement \"Bring Your Own Key\" (BYOK), now a paid Enterprise add-on"
+                        "value": "Led the effort to implement \"Bring Your Own Key\" (BYOK), now a paid Enterprise add-on"
                     },
                     {
                         "tags": [ "computerScience", "teaching" ],
@@ -172,19 +172,19 @@
                     },
                     {
                         "tags": [ "computerScience" ],
-                        "value": "Lead the effort to run Coveo's C++ code on ARM (AWS Graviton)"
+                        "value": "Led the effort to run Coveo's C++ code on ARM (AWS Graviton)"
                     },
                     {
                         "tags": [ "computerScience", "teaching" ],
-                        "value": "Introduce large scale refactoring via clang-tidy plugins and use it to replace custom implementations of std::filesystem::path and std::shared_ptr (the latter by an intern I supervised)"
+                        "value": "Introduced large scale refactoring via clang-tidy plugins and used it to replace custom implementations of std::filesystem::path and std::shared_ptr (the latter by an intern I supervised)"
                     },
                     {
                         "tags": [ "computerScience" ],
-                        "value": "Retire Jenkins (for GitHub Workflows, then the company-standard pipeline), a legacy central service (Node Manager) and C++ builds on Windows"
+                        "value": "Retired Jenkins (for GitHub Workflows, then the company-standard pipeline), a legacy central service (Node Manager) and C++ builds on Windows"
                     },
                     {
                         "tags": [ "computerScience" ],
-                        "value": "Speed up the most used Continuous Integration (CI) system by a factor 3"
+                        "value": "Sped up the most used Continuous Integration (CI) system by a factor 3"
                     },
                     {
                         "tags": [ "computerScience" ],
@@ -192,7 +192,7 @@
                     },
                     {
                         "tags": [ "computerScience", "teaching" ],
-                        "value": "Modernize the build of about one million lines of C++ code: MSBuild to CMake, and a custom dependency manager to Microsoft vcpkg (evaluated by an intern I supervised)"
+                        "value": "Modernized the build of about one million lines of C++ code: MSBuild to CMake, and a custom dependency manager to Microsoft vcpkg (evaluated by an intern I supervised)"
                     },
                     {
                         "tags": [ "teaching" ],
@@ -542,7 +542,7 @@
                 "value": "Stack Overflow https://stackoverflow.com/users/3068259/kevin"
             },
             {
-                "value": "Organize a C++ Meetup presenting our effort using large scale refactoring to replace a custom implementation of std::shared_ptr by the standard one"
+                "value": "Organized a C++ Meetup presenting our effort using large scale refactoring to replace a custom implementation of std::shared_ptr by the standard one"
             },
             {
                 "value": "Talk \"Unit testing in scientific programming\" at Université de Sherbrooke (2013)"
